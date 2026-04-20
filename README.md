@@ -1,4 +1,6 @@
-# Biomedical Data Science
+# Biomedical Data Science - Hands On
+
+-Mishra
 
 **Heart Disease Analysis**
 Heart disease is a term covering any disorder of the heart. Heart diseases have become a major concern to deal with as studies show that the number of deaths due to heart diseases have increased significantly over the past few decades.
