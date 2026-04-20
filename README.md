@@ -56,7 +56,9 @@ This data set is from 1988 and consists of four databases: Cleveland, Hungary, S
 
 
 #### Dataset source:
+Janosi, A., Steinbrunn, W., Pfisterer, M., & Detrano, R. (1989). Heart Disease [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C52P4X.
 https://archive.ics.uci.edu/ml/datasets/Heart+Disease
+
 
 
 # Exercise 1 [Heart Disease Analysis](https://colab.research.google.com/drive/1YuFgxiw57YHaFqwlj2rvgldEOT3JgYQ-?usp=sharing)
